@@ -1,0 +1,84 @@
+# ── OS ─────────────────────────────────────────────────────────────────────────
+# Linux
+*~
+*.o
+*.o.cmd
+*.o.d
+*.ko
+*.ko.cmd
+*.mod.c
+*.d
+*.so
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trash
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.msi
+
+# ── Shell scripts (bash, fish) ────────────────────────────────────────────────
+*.tmp
+*.bak
+# session/history
+*.log
+*.sql
+*.sqlite
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+*.egg
+env/
+.env/
+venv/
+.venv/
+.env
+
+# ── Java ──────────────────────────────────────────────────────────────────────
+.classpath
+.class
+.jar
+
+# ── Lua ───────────────────────────────────────────────────────────────────────
+*.luac
+luac.out
+
+# ── General ───────────────────────────────────────────────────────────────────
+
+.project
+.settings
+.idea
+.metadata
+*.orig
+
+# lock files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor swap files
+*.sw?
+*.swo
+*.swn
+
+**/.claude/settings.local.json
+.claude/
+.codex/
+.opencode/
+.gemini/
+.agent/
+.github/
+.cursor/
